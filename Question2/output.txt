@@ -1,0 +1,7 @@
+Parent is monitoring child.
+Parent is monitoring child.
+Parent is monitoring child.
+Parent is monitoring child.
+Parent is monitoring child.
+Child is unresponsive. Sending SIGTERM.
+Child terminated and collected.

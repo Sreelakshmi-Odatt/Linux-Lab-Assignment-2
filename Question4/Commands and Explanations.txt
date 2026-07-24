@@ -1,0 +1,11 @@
+The command tail -f application.log continuously monitors the log file and displays new entries as they are added.
+
+The command grep "ERROR" filters the output and displays only the log entries that contain the word ERROR.
+
+The pipe (|) passes the output of one command directly to another command, making the process more efficient.
+
+The command tee -a error_report.txt displays the ERROR messages on the screen and also saves them to the error_report.txt file without overwriting the existing content.
+
+The >> operator appends new messages to the report file instead of replacing its contents.
+
+The 2>/dev/null redirection suppresses unnecessary error messages and keeps the output clean.

@@ -1,0 +1,15 @@
+Explanations
+--------------
+A swap file is created automatically when you edit a file in vi. It helps recover unsaved changes if the system crashes.
+
+The undo history lets you undo or redo changes while editing the file.
+
+Registers store copied or deleted text and can help you get it back.
+
+Backup files keep the last saved version of the file and can be used if needed.
+
+Auto-recovery checks for a swap file after a crash and helps recover the file.
+
+The command vi -r config.txt is used to recover the file from the swap file.
+
+The swap file is the best recovery method because it saves the latest unsaved changes. After recovering the file, save it with a new name and check it before deleting the swap file.

@@ -1,0 +1,5 @@
+Employee records written.
+Employee 2 updated.
+Retrieved Record:
+3 Meera 50000.00
+File closed.

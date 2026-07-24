@@ -1,0 +1,9 @@
+Explanation
+------------
+=> The fork() command creates a new child process.
+=> The return value 0 means the child process is running.
+=> A positive return value means the parent process is running.
+=> waitpid() checks whether the child has finished.
+=> WNOHANG allows the parent to continue instead of waiting.
+=> kill(pid, SIGTERM) terminates an unresponsive child.
+=> The final waitpid() collects the terminated child and prevents it from becoming a zombie process.

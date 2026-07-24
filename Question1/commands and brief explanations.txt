@@ -1,0 +1,17 @@
+=> Command  mkdir -p is used to created folders for submissions, backup, and screenshots.
+
+=> Command sha256sum had generated a checksum to identify duplicate files.
+
+=> The grep command checked whether the checksum already existed.
+
+=> The cpis command used here to copied only unique files to the backup folder.
+
+ => The chmod +x made the shell script executable.
+
+=>  This ./duplicate_backup.sh command is used to run the script to process files, detect duplicates, create backups, and generate the report.
+
+=> cat report.txt displayed the processing report.
+
+=> ls backup used to verify that only unique files were backed up.
+
+=> cat errors.log displayed any error messages generated during execution.

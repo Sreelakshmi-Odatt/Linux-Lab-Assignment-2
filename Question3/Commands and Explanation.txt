@@ -1,0 +1,13 @@
+The command gcc employee_records.c -o employee_records compiles the C source code and creates an executable file named employee_records.
+
+The command ./employee_records runs the program. It creates a file, writes employee records, updates one record, reads a specific record, and then closes the file.
+
+The open() system call creates or opens the employee file so that the program can perform file operations.
+
+The write() system call writes the employee records into the file.
+
+The lseek() system call moves the file pointer directly to a specific employee record, allowing the program to update or retrieve a record without reading the entire file.
+
+The read() system call reads the selected employee record from the file.
+
+The close() system call closes the file after all operations are completed and releases the file resources.
